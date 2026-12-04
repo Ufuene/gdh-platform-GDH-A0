@@ -42,7 +42,7 @@ from app.data_manager.sample import Sample
 # CONFIGURAÇÃO MQTT
 # ============================================================
 
-MQTT_BROKER = "192.168.15.21"
+MQTT_BROKER = "gdh-edge.local"
 MQTT_PORT = 1883
 MQTT_TOPIC = "pv/data"
 MQTT_CLIENT_ID = "GDH_EDGE_SUBSCRIBER"
